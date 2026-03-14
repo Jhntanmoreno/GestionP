@@ -1,0 +1,6 @@
+@GestionP.Domain_HostAddress = http://localhost:5052
+
+GET {{GestionP.Domain_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
